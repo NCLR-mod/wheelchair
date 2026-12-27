@@ -1,0 +1,13 @@
+id = "wheelchair"
+name = "虚拟鼠标群"
+version = "0.11.40"
+description = "召唤一群环绕玩家的虚拟鼠标指针。单人模式可自动砍树、采矿、合成工具和狩猎。关闭「工作」后，指针只环绕，不执行任务。联机模式可在原版交互距离内用准星采矿、砍木和采石。0.11.40 右上角改成一颗原版「参数」按钮，点开参数面板统一调工作开关、指针数量与尺寸、挖掘名单，HUD 上不再单独放工作按钮。"
+authors = ["NCLR community"]
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+wasm_memory_mib = 128
+
+[wasm]
+sha512 = "f2ecbdee1574578746475358901f3e4f02f2c1623ffdeeb1f329130fea3d2663c5c127cc97fdfb095fabbfef7766189bc42f72a748ca3b17a6cd52d31bd869da"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
